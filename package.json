@@ -51,7 +51,7 @@
     "watch": "tsc --watch"
   },
   "dependencies": {
-    "dompurify": "^3.4.16"
+    "dompurify": "^3.5.2"
   },
   "devDependencies": {
     "@babel/core": "^7.28.5",
